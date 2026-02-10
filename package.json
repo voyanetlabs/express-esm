@@ -1,10 +1,10 @@
 {
-  "name": "esmexpress",
-  "version": "0.0.0",
+  "name": "express-esm",
+  "version": "0.0.1",
   "type": "module",
   "scripts": {
-    "dev": "node --watch server/server.js",
-    "start": "node server/server.js"
+    "dev": "DEBUG=express-esm:* node --watch bin/www",
+    "start": "node bin/www"
   },
   "dependencies": {
     "bluebird": "^3.7.2",
