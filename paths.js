@@ -1,3 +1,5 @@
+// ATTENZIONE! __dirname e' FISSA sulla directory di base
+
 import { fileURLToPath } from 'node:url';
 import { dirname } from 'node:path';
 
